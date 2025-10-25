@@ -4,7 +4,7 @@
 ## Objective
 
 This project focused on decoding and verifying JSON Web Tokens (JWTs) to authenticate users and enforce access control.  
-In the second part, comprehensive unit testing was implemented to detect security violations and validate authorization logic, including an added no admin on weekends policy.
+In the second part, comprehensive unit testing was implemented to detect security violations and validate authorization logic, including adding a no admin on weekends policy.
 
 The assignment built core skills in authentication, cryptographic validation, and secure code testing.
 
@@ -12,12 +12,12 @@ The assignment built core skills in authentication, cryptographic validation, an
 
 ## Skills Learned
 
-* Understanding **JWT structure and cryptographic validation**
-* Implementing **secure authorization checks** in Python
-* Writing **custom exception classes** for error handling
-* Building **modular, testable Python code**
-* Using **pytest and pytest-cov** for coverage-driven development
-* Incorporating **logging** and best practices for secure exits (`sys.exit()`)
+* Understanding JWT structure and cryptographic validation
+* Implementing secure authorization checks in Python
+* Writing custom exception classes for error handling
+* Building modular, testable Python code
+* Using pytest and pytest-cov for coverage-driven development
+* Incorporating logging and best practices for secure exits (`sys.exit()`)
 
 ---
 ## Tools used
@@ -67,7 +67,6 @@ Expanded functionality to include:
 | `check_weekend(dictionary, weekday)` | Restricts admin access on weekends; raises `WeekendExec` if Saturday or Sunday. |
 | `encode_JWT(payload, secretkey)` | Generates a signed JWT for testing and validation. |
 
-
 ---
 
 
@@ -83,8 +82,7 @@ Expanded functionality to include:
 
 ## Credits
 
-* Project provided by: University of Tulsa — CYB-2013: Secure Programming made by Dr. Tyler Moore
+* Project provided by: University of Tulsa — CYB-2013: Secure Software Development 2 Programming made by Dr. Tyler Moore
 * Instructor: Dr. Pei
-* Implementation and testing by **Harrison “Luke” Zimmerer**
   
 ---
